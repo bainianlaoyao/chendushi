@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 236" fill="#171919">
+  <path fill="#c7c6fa" d="M0 0h480v236H0z" class="paper" />
+  <g class="glints">
+    <path id="s" d="M0-15Q1-1 12 0Q1 1 0 16Q-1 1-12 0Q-1-1 0-15" transform="translate(68 90)" />
+    <use href="#s" x="335" y="60" />
+    <use href="#s" transform="translate(292 -8) scale(.67)" />
+  </g>
+  <g fill="none" stroke="#8783d1" stroke-width="1.5" class="gridlines">
+    <path d="M0 206L480 40M96 236 480 103M290 236l190-66M0 135 395 0M0 59 180 0M0 124l321 112M0 56l480 166M47 0l433 149M244 0l236 80" />
+  </g>
+  <g class="window">
+    <g transform="rotate(-7 230 120)">
+      <rect x="132" y="50" width="221" height="146" rx="12" />
+      <rect x="122" y="39" width="221" height="146" rx="12" fill="#f6f3ff" stroke="#171919" stroke-width="4" />
+      <path d="M122 72h221v104q0 9-12 9H134q-12 0-12-11" />
+      <circle cx="139" cy="56" r="5" />
+      <circle cx="155" cy="56" r="5" />
+      <circle cx="171" cy="56" r="5" />
+      <path d="M190 106l-28 21 28 21m78-42 28 21-28 21m-24-57-30 72" fill="none" stroke="#bfb3ff" stroke-width="11" class="brackets" />
+    </g>
+  </g>
+  <path d="M315 132l76 29-32 9 14 29-18 8-13-31-21 23z" fill="#fffeea" stroke="#171919" stroke-width="4" class="cursor" />
+</svg>

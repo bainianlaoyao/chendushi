@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 236" fill="#171919">
+  <path fill="#efb6c4" d="M0 0h480v236H0z" class="paper" />
+  <g class="glints">
+    <path id="s" d="M0-15Q1-1 12 0Q1 1 0 16Q-1 1-12 0Q-1-1 0-15" transform="translate(68 90)" />
+    <use href="#s" x="335" y="60" />
+    <use href="#s" transform="translate(292 -8) scale(.67)" />
+  </g>
+  <circle cx="235" cy="116" r="92" fill="#e47388" class="sun-disc" />
+  <g transform="rotate(-13 220 120)">
+    <g class="top-hat">
+      <path d="M155 130V93c0-97 170-97 170 0v37Z" />
+      <ellipse cx="240" cy="135" rx="132" ry="19" />
+      <path d="M155 99h170v19H155Z" fill="#feeccc" />
+    </g>
+    <path d="M238 197q-13-26-44-10-23 11-29-2 4 32 73 12m0 0q13-26 44-10 23 11 29-2-4 32-73 12" />
+  </g>
+</svg>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 236" fill="#171919">
+  <path fill="#a7d4bf" d="M0 0h480v236H0z" class="paper" />
+  <g class="glints">
+    <path id="s" d="M0-15Q1-1 12 0Q1 1 0 16Q-1 1-12 0Q-1-1 0-15" transform="translate(68 90)" />
+    <use href="#s" x="335" y="60" />
+    <use href="#s" transform="translate(292 -8) scale(.67)" />
+  </g>
+  <path d="M125 15h220v210h-220v-190" fill="none" stroke="#171919" stroke-width="4" class="labyrinth" />
+  <path d="M135 24h200v192h-200v-172" fill="none" stroke="#171919" stroke-width="4" class="labyrinth" />
+  <path d="M145 33h180v174h-180v-154" fill="none" stroke="#171919" stroke-width="4" class="labyrinth" />
+  <path d="M155 42h160v156h-160v-136" fill="none" stroke="#171919" stroke-width="4" class="labyrinth" />
+  <path d="M165 51h140v138h-140v-118" fill="none" stroke="#171919" stroke-width="4" class="labyrinth" />
+  <path d="M175 60h120v120h-120v-100" fill="none" stroke="#171919" stroke-width="4" class="labyrinth" />
+  <path d="M185 69h100v102h-100v-82" fill="none" stroke="#171919" stroke-width="4" class="labyrinth" />
+  <path d="M195 78h80v84h-80v-64" fill="none" stroke="#171919" stroke-width="4" class="labyrinth" />
+  <path d="M205 87h60v66h-60v-46" fill="none" stroke="#171919" stroke-width="4" class="labyrinth" />
+  <path d="M215 96h40v48h-40v-28" fill="none" stroke="#171919" stroke-width="4" class="labyrinth" />
+  <path d="M225 105h20v30h-20v-10" fill="none" stroke="#171919" stroke-width="4" class="labyrinth" />
+  <circle cx="240" cy="118" r="16" class="core" />
+</svg>

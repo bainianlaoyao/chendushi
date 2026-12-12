@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 236" fill="#171919">
+  <path fill="#f4cd82" d="M0 0h480v236H0z" class="paper" />
+  <g class="glints">
+    <path id="s" d="M0-15Q1-1 12 0Q1 1 0 16Q-1 1-12 0Q-1-1 0-15" transform="translate(68 90)" />
+    <use href="#s" x="335" y="60" />
+    <use href="#s" transform="translate(292 -8) scale(.67)" />
+  </g>
+  <path d="M110 98l126-78 135 78v106H110Z" />
+  <g class="sheet">
+    <path d="M135 153l10-121 191 14-8 132" fill="#fff9e4" />
+    <path d="M175 66l127 9m-130 13 118 9m-122 13 76 5" stroke="#1d1c1b" stroke-width="4" />
+  </g>
+  <path d="M110 98l130 67 131-67v108H110Z" fill="#e8613d" />
+  <path d="M110 205l131-64 130 64" fill="#fa8154" stroke="#171919" stroke-width="3" />
+  <circle cx="242" cy="151" r="19" class="seal" />
+</svg>

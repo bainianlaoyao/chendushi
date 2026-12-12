@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 236" fill="#171919">
+  <path fill="#a4c9ec" d="M0 0h480v236H0z" class="paper" />
+  <g class="glints">
+    <path id="s" d="M0-15Q1-1 12 0Q1 1 0 16Q-1 1-12 0Q-1-1 0-15" transform="translate(68 90)" />
+    <use href="#s" x="335" y="60" />
+    <use href="#s" transform="translate(292 -8) scale(.67)" />
+  </g>
+  <circle cx="173" cy="106" r="72" fill="#ffefc5" class="sun-disc" />
+  <path d="M0 236V151l80-43 140 85 139-87 121 83v47Z" fill="#6392bb" />
+  <path d="M0 219l480-25v42H0" />
+  <g class="train">
+    <path d="M120 124h360v64H120Z" fill="#f85933" />
+    <path d="M110 117h370v13H110zm20 23h45v26h-45zm65 0h45v26h-45zm65 0h45v26h-45zm65 0h45v26h-45zm65 0h45v26h-45zM70 190h410v8H70Z" />
+    <circle cx="150" cy="192" r="17" />
+    <circle cx="280" cy="192" r="17" />
+    <circle cx="410" cy="192" r="17" />
+  </g>
+  <path d="M223 94q-35-38 19-40 17-44 66-11 24-40 63-12 58-59 126-27v40q-64-10-92 11-10 16-52 11-63 23-78 11Z" fill="#fff4d8" class="steam" />
+</svg>
