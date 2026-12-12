@@ -1,0 +1,7 @@
+{
+  "name": "chendushi",
+  "private": true,
+  "description": "沉读室浏览器回归测试",
+  "scripts": {"test": "node tests/motion.cjs && node tests/mobile.cjs"},
+  "devDependencies": {"jsdom": "26.1.0", "playwright": "^1.55.0"}
+}

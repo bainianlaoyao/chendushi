@@ -1,0 +1,11 @@
+dist/
+node_modules/
+.venv/
+__pycache__/
+*.pyc
+.env
+.env.*
+.openai/
+*.zip
+*.tar
+.DS_Store
